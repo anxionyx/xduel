@@ -1,0 +1,30 @@
+{
+  "name": "xduel",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "HTML5"
+  ],
+  "homepage": "https://github.com/anxionyx/xduel#readme",
+  "bugs": {
+    "url": "https://github.com/anxionyx/xduel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anxionyx/xduel.git"
+  },
+  "license": "ISC",
+  "author": "Anxionyx",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "xduel": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "open": "^11.0.0"
+  }
+}
